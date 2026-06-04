@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/>
+<title>实时地图</title>
+<link rel="stylesheet" href="./leaflet/leaflet.css"/>
+<style>
+html,body,#container{width:100%;height:100%;margin:0;padding:0;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#F8F9FA}
+.leaflet-container{background:#F8F9FA}
+.leaflet-control-attribution,.leaflet-control-zoom{display:none!important}
+#loading{position:absolute;inset:0;z-index:500;display:flex;align-items:center;justify-content:center;flex-direction:column;background:#F8F9FA;color:#86868B;font-size:12px;pointer-events:none}
+#loading .btn{pointer-events:auto;margin-top:10px;padding:6px 20px;border:1px solid #D1D1D6;border-radius:16px;background:#fff;color:#1D1D1F;font-size:12px;cursor:pointer}
+#tap{position:absolute;inset:0;z-index:400;background:transparent;cursor:pointer}
+.vd{width:9px;height:9px;border-radius:50%;background:#6C63FF;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.28)}
+.ud{width:11px;height:11px;border-radius:50%;background:#38BDF8;border:2.5px solid #fff;box-shadow:0 0 0 5px rgba(56,189,248,.22)}
+</style>
+</head>
+<body>
+<div id="container"></div>
+<div id="loading">加载中…</div>
+<div id="tap"></div>
+<script src="./leaflet/leaflet.js"></script>
+<script>
+(function(){
+var map,tl,um,markers=[],tileOk=false,curSrc=0,tileErr=0,tileLoad=0,pv=null,pl=null;
+
+var SRC=[
+ {u:'https://webrd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=8&x={x}&y={y}&z={z}',s:'1234'},
+ {u:'https://rt{s}.map.gtimg.com/tile?z={z}&x={x}&y={y}&type=vector&styleid=3',s:'0123'},
+ {u:'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',s:'abcd'},
+ {u:'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',s:'abc'}
+];
+
+function show(m,e){
+ var l=document.getElementById('loading');
+ l.innerHTML='<div>'+(m||'加载中…')+'</div>'+(e?'<button class="btn" onclick="location.reload()">重试</button>':'');
+}
+function hide(){document.getElementById('loading').style.display='none';}
+
+function loadSrc(idx){
+ if(idx>=SRC.length){show('地图加载失败',true);return;}
+ curSrc=idx;var s=SRC[idx];
+ if(tl)map.removeLayer(tl);
+ tileErr=0;tileLoad=0;
+ tl=L.tileLayer(s.u,{maxZoom:18,subdomains:s.s||'abc'});
+ tl.on('tileerror',function(){tileErr++;if(tileErr>5&&tileLoad<2)loadSrc(idx+1);});
+ tl.on('tileload',function(){tileLoad++;if(!tileOk){tileOk=true;hide();flush();}});
+ tl.addTo(map);
+ setTimeout(function(){if(!tileOk&&curSrc===idx)loadSrc(idx+1);},5000);
+}
+
+function flush(){
+ if(pv){applyV(pv);pv=null;}
+ if(pl){applyL(pl[0],pl[1]);pl=null;}
+}
+
+map=L.map('container',{zoomControl:false,attributionControl:false,dragging:false,scrollWheelZoom:false,doubleClickZoom:false,touchZoom:false,boxZoom:false,keyboard:false,tap:false,preferCanvas:true}).setView([23.1291,113.2644],12);
+loadSrc(0);
+
+function applyV(vs){
+ if(!tileOk){pv=vs;return;}
+ markers.forEach(function(m){map.removeLayer(m);});markers=[];
+ var list=Array.isArray(vs)?vs:[];
+ list.forEach(function(v){
+  var lng=Number(v.longitude),lat=Number(v.latitude);
+  if(!isFinite(lng)||!isFinite(lat))return;
+  markers.push(L.marker([lat,lng],{icon:L.divIcon({html:'<div class="vd"></div>',iconSize:[9,9],iconAnchor:[4,4]})}).addTo(map));
+ });
+ if(markers.length)map.fitBounds(L.featureGroup(markers).getBounds().pad(0.3));
+}
+
+function applyL(lng,lat){
+ if(!tileOk){pl=[lng,lat];return;}
+ var pos=[Number(lat),Number(lng)];
+ if(!isFinite(pos[0])||!isFinite(pos[1]))return;
+ if(!um)um=L.marker(pos,{icon:L.divIcon({html:'<div class="ud"></div>',iconSize:[11,11],iconAnchor:[5,5]})}).addTo(map);
+ else um.setLatLng(pos);
+}
+
+document.getElementById('tap').onclick=function(){
+ if(window.MapBridge&&window.MapBridge.onMiniMapTap)window.MapBridge.onMiniMapTap();
+};
+window.setVenues=function(vs){applyV(vs);};
+window.updateUserLocation=function(lng,lat){applyL(lng,lat);};
+})();
+</script>
+</body>
+</html>

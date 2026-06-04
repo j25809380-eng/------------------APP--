@@ -1,0 +1,7 @@
+#Thu Jun 04 10:28:36 GMT+08:00 2026
+base.0=C\:\\Users\\25809\\Desktop\\张文杰-许智森-陈锦涛-体育场馆预约APP源码\\app\\build\\intermediates\\dex\\release\\mergeDexRelease\\classes.dex
+base.1=C\:\\Users\\25809\\Desktop\\张文杰-许智森-陈锦涛-体育场馆预约APP源码\\app\\build\\intermediates\\dex\\release\\mergeDexRelease\\classes2.dex
+path.0=classes.dex
+path.1=classes2.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex

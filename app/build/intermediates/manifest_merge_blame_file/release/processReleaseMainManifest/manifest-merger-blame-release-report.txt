@@ -1,0 +1,284 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.sportsvenuebooking"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10    <!-- Retrofit-ready: INTERNET permission for future API integration -->
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:4:5-67
+11-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+12-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:5:5-81
+12-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:5:22-78
+13    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+13-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:6:5-79
+13-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:6:22-76
+14    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+14-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:7:5-79
+14-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:7:22-76
+15    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+15-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:8:5-76
+15-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:8:22-73
+16
+17    <permission
+17-->[androidx.core:core:1.9.0] C:\Users\25809\.gradle\caches\8.10\transforms\b26171f413559964862fa1bb737c38b5\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+18        android:name="com.example.sportsvenuebooking.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+18-->[androidx.core:core:1.9.0] C:\Users\25809\.gradle\caches\8.10\transforms\b26171f413559964862fa1bb737c38b5\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+19        android:protectionLevel="signature" />
+19-->[androidx.core:core:1.9.0] C:\Users\25809\.gradle\caches\8.10\transforms\b26171f413559964862fa1bb737c38b5\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+20
+21    <uses-permission android:name="com.example.sportsvenuebooking.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+21-->[androidx.core:core:1.9.0] C:\Users\25809\.gradle\caches\8.10\transforms\b26171f413559964862fa1bb737c38b5\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+21-->[androidx.core:core:1.9.0] C:\Users\25809\.gradle\caches\8.10\transforms\b26171f413559964862fa1bb737c38b5\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+22
+23    <application
+23-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:10:5-53:19
+24        android:name="com.example.sportsvenuebooking.AppApplication"
+24-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:11:9-39
+25        android:allowBackup="false"
+25-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:12:9-36
+26        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+26-->[androidx.core:core:1.9.0] C:\Users\25809\.gradle\caches\8.10\transforms\b26171f413559964862fa1bb737c38b5\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+27        android:extractNativeLibs="false"
+28        android:label="@string/app_name"
+28-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:13:9-41
+29        android:theme="@style/Theme.SportsBooking"
+29-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:15:9-51
+30        android:usesCleartextTraffic="true" >
+30-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:14:9-44
+31
+32        <!-- Launcher Activity (exported=true) -->
+33        <activity
+33-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:18:9-25:20
+34            android:name="com.example.sportsvenuebooking.view.home.HomeActivity"
+34-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:19:13-51
+35            android:exported="true" >
+35-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:20:13-36
+36            <intent-filter>
+36-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:21:13-24:29
+37                <action android:name="android.intent.action.MAIN" />
+37-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:22:17-69
+37-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:22:25-66
+38
+39                <category android:name="android.intent.category.LAUNCHER" />
+39-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:23:17-77
+39-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:23:27-74
+40            </intent-filter>
+41        </activity>
+42
+43        <!-- Internal Activities (exported=false) -->
+44        <activity
+44-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:28:9-29:58
+45            android:name="com.example.sportsvenuebooking.view.login.LoginActivity"
+45-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:28:19-59
+46            android:exported="false"
+46-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:28:60-84
+47            android:windowSoftInputMode="adjustResize" />
+47-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:29:13-55
+48        <activity
+48-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:30:9-31:58
+49            android:name="com.example.sportsvenuebooking.view.login.RegisterActivity"
+49-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:30:19-62
+50            android:exported="false"
+50-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:30:63-87
+51            android:windowSoftInputMode="adjustResize" />
+51-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:31:13-55
+52        <activity
+52-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:32:9-80
+53            android:name="com.example.sportsvenuebooking.view.MainActivity"
+53-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:32:19-52
+54            android:exported="false" />
+54-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:32:53-77
+55        <activity
+55-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:33:9-91
+56            android:name="com.example.sportsvenuebooking.view.venue.VenueListActivity"
+56-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:33:19-63
+57            android:exported="false" />
+57-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:33:64-88
+58        <activity
+58-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:34:9-93
+59            android:name="com.example.sportsvenuebooking.view.venue.VenueDetailActivity"
+59-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:34:19-65
+60            android:exported="false" />
+60-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:34:66-90
+61        <activity
+61-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:35:9-90
+62            android:name="com.example.sportsvenuebooking.view.venue.VenueMapActivity"
+62-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:35:19-62
+63            android:exported="false" />
+63-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:35:63-87
+64        <activity
+64-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:36:9-91
+65            android:name="com.example.sportsvenuebooking.view.booking.BookingActivity"
+65-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:36:19-63
+66            android:exported="false" />
+66-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:36:64-88
+67        <activity
+67-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:37:9-91
+68            android:name="com.example.sportsvenuebooking.view.order.OrderListActivity"
+68-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:37:19-63
+69            android:exported="false" />
+69-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:37:64-88
+70        <activity
+70-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:38:9-91
+71            android:name="com.example.sportsvenuebooking.view.profile.ProfileActivity"
+71-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:38:19-63
+72            android:exported="false" />
+72-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:38:64-88
+73        <activity
+73-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:39:9-97
+74            android:name="com.example.sportsvenuebooking.view.profile.FavoriteVenueActivity"
+74-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:39:19-69
+75            android:exported="false" />
+75-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:39:70-94
+76        <activity
+76-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:40:9-96
+77            android:name="com.example.sportsvenuebooking.view.profile.SportsReportActivity"
+77-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:40:19-68
+78            android:exported="false" />
+78-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:40:69-93
+79        <activity
+79-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:41:9-95
+80            android:name="com.example.sportsvenuebooking.view.profile.SportsDiaryActivity"
+80-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:41:19-67
+81            android:exported="false" />
+81-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:41:68-92
+82        <activity
+82-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:42:9-91
+83            android:name="com.example.sportsvenuebooking.view.profile.ContactActivity"
+83-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:42:19-63
+84            android:exported="false" />
+84-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:42:64-88
+85        <activity
+85-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:43:9-89
+86            android:name="com.example.sportsvenuebooking.view.profile.AboutActivity"
+86-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:43:19-61
+87            android:exported="false" />
+87-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:43:62-86
+88        <activity
+88-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:44:9-97
+89            android:name="com.example.sportsvenuebooking.view.service.ServiceCenterActivity"
+89-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:44:19-69
+90            android:exported="false" />
+90-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:44:70-94
+91        <activity
+91-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:45:9-89
+92            android:name="com.example.sportsvenuebooking.view.service.EventActivity"
+92-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:45:19-61
+93            android:exported="false" />
+93-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:45:62-86
+94        <activity
+94-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:46:9-92
+95            android:name="com.example.sportsvenuebooking.view.service.TrainingActivity"
+95-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:46:19-64
+96            android:exported="false" />
+96-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:46:65-89
+97        <activity
+97-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:47:9-90
+98            android:name="com.example.sportsvenuebooking.view.service.CouponActivity"
+98-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:47:19-62
+99            android:exported="false" />
+99-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:47:63-87
+100        <activity
+100-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:48:9-95
+101            android:name="com.example.sportsvenuebooking.view.service.FitnessTestActivity"
+101-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:48:19-67
+102            android:exported="false" />
+102-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:48:68-92
+103        <activity
+103-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:49:9-91
+104            android:name="com.example.sportsvenuebooking.view.service.CheckInActivity"
+104-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:49:19-63
+105            android:exported="false" />
+105-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:49:64-88
+106        <activity
+106-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:50:9-92
+107            android:name="com.example.sportsvenuebooking.view.admin.AdminVenueActivity"
+107-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:50:19-64
+108            android:exported="false" />
+108-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:50:65-89
+109        <activity
+109-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:51:9-92
+110            android:name="com.example.sportsvenuebooking.view.admin.AdminOrderActivity"
+110-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:51:19-64
+111            android:exported="false" />
+111-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:51:65-89
+112        <activity
+112-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:52:9-92
+113            android:name="com.example.sportsvenuebooking.view.admin.SuperAdminActivity"
+113-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:52:19-64
+114            android:exported="false" />
+114-->C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app\src\main\AndroidManifest.xml:52:65-89
+115
+116        <provider
+116-->[androidx.emoji2:emoji2:1.2.0] C:\Users\25809\.gradle\caches\8.10\transforms\47eb812b0256798ac80de2b69a32672c\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+117            android:name="androidx.startup.InitializationProvider"
+117-->[androidx.emoji2:emoji2:1.2.0] C:\Users\25809\.gradle\caches\8.10\transforms\47eb812b0256798ac80de2b69a32672c\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+118            android:authorities="com.example.sportsvenuebooking.androidx-startup"
+118-->[androidx.emoji2:emoji2:1.2.0] C:\Users\25809\.gradle\caches\8.10\transforms\47eb812b0256798ac80de2b69a32672c\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+119            android:exported="false" >
+119-->[androidx.emoji2:emoji2:1.2.0] C:\Users\25809\.gradle\caches\8.10\transforms\47eb812b0256798ac80de2b69a32672c\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+120            <meta-data
+120-->[androidx.emoji2:emoji2:1.2.0] C:\Users\25809\.gradle\caches\8.10\transforms\47eb812b0256798ac80de2b69a32672c\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+121                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+121-->[androidx.emoji2:emoji2:1.2.0] C:\Users\25809\.gradle\caches\8.10\transforms\47eb812b0256798ac80de2b69a32672c\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+122                android:value="androidx.startup" />
+122-->[androidx.emoji2:emoji2:1.2.0] C:\Users\25809\.gradle\caches\8.10\transforms\47eb812b0256798ac80de2b69a32672c\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+123            <meta-data
+123-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\25809\.gradle\caches\8.10\transforms\73f7bb57f050cfc23c6ead099fe54bd1\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+124                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+124-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\25809\.gradle\caches\8.10\transforms\73f7bb57f050cfc23c6ead099fe54bd1\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+125                android:value="androidx.startup" />
+125-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\25809\.gradle\caches\8.10\transforms\73f7bb57f050cfc23c6ead099fe54bd1\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+126            <meta-data
+126-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+127                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+127-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+128                android:value="androidx.startup" />
+128-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+129        </provider>
+130
+131        <receiver
+131-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+132            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+132-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+133            android:directBootAware="false"
+133-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+134            android:enabled="true"
+134-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+135            android:exported="true"
+135-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+136            android:permission="android.permission.DUMP" >
+136-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+137            <intent-filter>
+137-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+138                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+138-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+138-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+139            </intent-filter>
+140            <intent-filter>
+140-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+141                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+141-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+141-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+142            </intent-filter>
+143            <intent-filter>
+143-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+144                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+144-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+144-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+145            </intent-filter>
+146            <intent-filter>
+146-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+147                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+147-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+147-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\25809\.gradle\caches\8.10\transforms\5b60b0c5b6db3f56971c85f7c8abc0d3\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+148            </intent-filter>
+149        </receiver>
+150    </application>
+151
+152</manifest>

@@ -1,0 +1,19 @@
+<lint-module
+    format="1"
+    dir="C:\Users\25809\Desktop\张文杰-许智森-陈锦涛-体育场馆预约APP源码\app"
+    name=":app"
+    type="APP"
+    maven="SportsVenueBooking:app:unspecified"
+    agpVersion="8.7.0"
+    buildFolder="build"
+    bootClassPath="C:\Users\25809\AppData\Local\Android\Sdk\platforms\android-34\android.jar;C:\Users\25809\AppData\Local\Android\Sdk\build-tools\34.0.0\core-lambda-stubs.jar"
+    javaSourceLevel="1.8"
+    compileTarget="android-34"
+    neverShrinking="true">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>

@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 *)",
+      "Bash(grep -n 'public void\\\\|protected void\\\\|private void\\\\|public boolean\\\\|}$' \"C:/Users/25809/Desktop/体育场馆预约/app/src/main/java/com/example/sportsvenuebooking/view/booking/BookingActivity.java\")",
+      "Bash(grep -n '}$' \"C:/Users/25809/Desktop/体育场馆预约/app/src/main/java/com/example/sportsvenuebooking/view/order/OrderListActivity.java\")",
+      "Bash(grep -n '}$' \"C:/Users/25809/Desktop/体育场馆预约/app/src/main/java/com/example/sportsvenuebooking/view/profile/ProfileActivity.java\")",
+      "Bash(npm list *)",
+      "Bash(npm install *)",
+      "Bash(node *)",
+      "Bash(pip install *)",
+      "Bash(pip show *)",
+      "Bash(\"C:/Users/25809/AppData/Local/Python/pythoncore-3.14-64/python.exe\" -m pip install reportlab)",
+      "Bash(curl -s http://localhost:3000/)",
+      "Bash(curl -s http://localhost:3000/api/venues)",
+      "Bash(curl -s -X POST http://localhost:3000/api/login -H \"Content-Type: application/json\" -d '{\"phone\":\"user1\",\"password\":\"123456\"}')",
+      "Bash(pkill -f \"node server.js\")",
+      "Bash(netstat -ano)",
+      "Bash(taskkill *)",
+      "Bash(npx kill-port *)",
+      "Bash(curl -s http://localhost:3000/api/venues/v001)",
+      "Bash(curl -s http://localhost:3000/api/login)",
+      "Bash(curl -s http://localhost:3000/api/orders)",
+      "Bash(curl -s http://localhost:3000/api/orders/o001/status)",
+      "Bash(curl -s http://localhost:3000/api/reviews)"
+    ]
+  }
+}

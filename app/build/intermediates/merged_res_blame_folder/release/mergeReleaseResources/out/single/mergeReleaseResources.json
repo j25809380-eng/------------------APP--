@@ -1,0 +1,674 @@
+[
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_swimming_alt.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_swimming_alt.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_archery_alt.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_archery_alt.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_open_hours.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_open_hours.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_football.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_football.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_home_hero.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_home_hero.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_swimming2.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_swimming2.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_app_logo.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_app_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_service_status.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_service_status.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\anim_slide_out_right.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\anim\\slide_out_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_venue_list.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_venue_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_skeleton_shimmer.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_skeleton_shimmer.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_volleyball_card.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_volleyball_card.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_volleyball_alt.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_volleyball_alt.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_archery_card.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_archery_card.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_boxing_alt.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_boxing_alt.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_include_skeleton_venue_list.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\include_skeleton_venue_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_squash_card.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_squash_card.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_tabletennis.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_tabletennis.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_order_list.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_order_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\anim_item_fade_in_up.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\anim\\item_fade_in_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_football_alt.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_football_alt.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_event.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_event.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_support.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_support.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_swimming.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_swimming.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_tennis.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_tennis.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_tennis2.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_tennis2.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_button_primary_gradient.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_button_primary_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_fitness_test.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_fitness_test.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_alipay_logo.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_alipay_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_list_header_overlay.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_list_header_overlay.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_login_dot.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_login_dot.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_squash_alt.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_squash_alt.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_venue_map.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_venue_map.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_report.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_report.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_football_card.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_football_card.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\anim_item_fade_out.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\anim\\item_fade_out.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_bottom_sheet.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_bottom_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_item_session_grid.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\item_session_grid.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_gym_card.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_gym_card.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_order.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_profile.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_type_pill.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_type_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_badminton.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_badminton.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_coupon.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_coupon.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_table_tennis_card.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_table_tennis_card.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_booking.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_booking.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_squash.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_squash.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_contact.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_contact.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_billiards.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_billiards.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_item_session.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\item_session.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_item_venue_card.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\item_venue_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\raw_users.json.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\raw\\users.json"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_coupon.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_coupon.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_about.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_about.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_yoga_alt.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_yoga_alt.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_card_overlay.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_card_overlay.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_favorite_venue.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_favorite_venue.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_wechat_logo.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_wechat_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_boxing_card.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_boxing_card.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_skating.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_skating.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\animator_login_float_in.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\animator\\login_float_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_skating_card.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_skating_card.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_yoga.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_yoga.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_about.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_about.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_basketball_card.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_basketball_card.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_default_avatar.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_default_avatar.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_sports_report.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_sports_report.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_list_orb_secondary.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_list_orb_secondary.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\color_navbar_item_color.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\color\\navbar_item_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_billiards_card.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_billiards_card.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_feature_pill.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_feature_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_tabletennis2.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_tabletennis2.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_login_gradient.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_login_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_football2.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_football2.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\anim_slide_out_left.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\anim\\slide_out_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_table_tennis.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_table_tennis.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_avatar_rainbow.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_avatar_rainbow.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_card_ripple.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_card_ripple.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_basketball.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_basketball.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_venue.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_venue.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_date_selectable.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_date_selectable.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_service_center.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_service_center.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_volleyball.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_volleyball.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_favorite_border.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_favorite_border.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\animator_button_press_scale.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\animator\\button_press_scale.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_badminton_card.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_badminton_card.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_glass_chip.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_glass_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_placeholder_venue.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\placeholder_venue.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\raw_sessions.json.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\raw\\sessions.json"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_phone.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_phone.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_home_section_card.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_home_section_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_home.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_search_bar.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_search_bar.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_list_header.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_list_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_basketball.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_basketball.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_dialog_payment.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\dialog_payment.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_item_date.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\item_date.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_football.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_football.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_checkin.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_checkin.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_tennis_card.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_tennis_card.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_training.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_training.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_billiards_alt.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_billiards_alt.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_placeholder_venue_small.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\placeholder_venue_small.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_dot_indicator.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_dot_indicator.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_favorite.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_favorite.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\raw_venues.json.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\raw\\venues.json"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_list_icon_button.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_list_icon_button.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_search.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_swimming_card.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_swimming_card.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_glassmorphism.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_glassmorphism.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_skating_alt.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_skating_alt.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_tag_subsidy.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_tag_subsidy.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_basketball2.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_basketball2.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_venue_detail.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_venue_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_swimming.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_swimming.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_price_tag.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_price_tag.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_dialog_booking_confirm.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\dialog_booking_confirm.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_venue_placeholder.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_venue_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_share.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_share.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_sports_diary.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_sports_diary.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_yoga_card.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_yoga_card.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_gym.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_gym.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\anim_slide_in_right.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\anim\\slide_in_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_bottom_nav_card.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_bottom_nav_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_item_order_card.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\item_order_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_arrow_back.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_arrow_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_badminton2.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_badminton2.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_location.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_location.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_avatar_ring.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_avatar_ring.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_tennis_alt.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_tennis_alt.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_climbing.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_climbing.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_new_tag.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_new_tag.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_wechat_pay.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_wechat_pay.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_boxing.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_boxing.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_tennis.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_tennis.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_activity_booking.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\activity_booking.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_home_stat_card.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_home_stat_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_profile_header.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_profile_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_basketball_alt.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_basketball_alt.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_session_full.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_session_full.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_archery.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_archery.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_session_normal.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_session_normal.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\raw_orders.json.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\raw\\orders.json"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\layout_item_type_chip.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\layout\\item_type_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_tag_vip.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_tag_vip.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_climbing_alt.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_climbing_alt.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_badminton_alt.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_badminton_alt.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\anim_slide_in_left.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\anim\\slide_in_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_session_selected.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_session_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_badminton.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_badminton.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_table_tennis_alt.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_table_tennis_alt.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_score_pill.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_score_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_gym_alt.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_gym_alt.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_diary.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_diary.xml"
+    },
+    {
+        "merged": "com.example.sportsvenuebooking.app-release-36:/layout_activity_venue_detail.xml.flat",
+        "source": "com.example.sportsvenuebooking.app-main-37:/layout/activity_venue_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_venue_climbing_card.png.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\venue_climbing_card.png"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_list_orb.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_list_orb.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_ic_level.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\ic_level.xml"
+    },
+    {
+        "merged": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-release-36:\\drawable_bg_venue_search_bar.xml.flat",
+        "source": "C:\\Users\\25809\\.gradle\\daemon\\8.10\\com.example.sportsvenuebooking.app-main-37:\\drawable\\bg_venue_search_bar.xml"
+    }
+]

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/>
+<title>实时地图</title>
+<link rel="stylesheet" href="./leaflet/leaflet.css"/>
+<style>
+:root{color-scheme:dark}
+html,body,#container{width:100%;height:100%;margin:0;padding:0;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#0d131f}
+.leaflet-container{background:#0d131f}
+#loading{position:absolute;inset:0;z-index:600;display:flex;align-items:center;justify-content:center;flex-direction:column;background:radial-gradient(circle at top,rgba(38,68,128,.24),transparent 48%),radial-gradient(circle at center,rgba(7,13,24,.94),rgba(7,13,24,.8));color:#f7fbff;font-size:14px;text-align:center;padding:24px;line-height:1.6;pointer-events:none}
+#loading .icon{font-size:32px;margin-bottom:12px}
+#loading.error{color:#ff8a80}
+#loading .btn{pointer-events:auto;margin-top:16px;padding:10px 32px;border:1px solid rgba(255,255,255,.2);border-radius:20px;background:rgba(255,255,255,.08);color:#fff;font-size:13px;cursor:pointer}
+#top,#bottom{position:absolute;left:12px;right:12px;z-index:500;border-radius:20px;background:rgba(13,19,31,.72);border:1px solid rgba(255,255,255,.08);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 18px 40px rgba(0,0,0,.24);color:#f4f7fb}
+#top{top:12px;padding:14px 16px 12px}
+#bottom{bottom:12px;padding:14px 16px}
+.title{font-size:16px;font-weight:700;margin-bottom:4px}
+.sub{font-size:12px;color:rgba(244,247,251,.74);line-height:1.45}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.08);color:#fff;font-size:11px}
+.btns{position:absolute;right:12px;top:92px;z-index:510;display:flex;flex-direction:column;gap:10px}
+.btns button{min-width:44px;min-height:44px;padding:0 14px;border:0;border-radius:14px;background:rgba(13,19,31,.78);color:#fff;font-size:13px;font-weight:600;box-shadow:0 12px 28px rgba(0,0,0,.24);backdrop-filter:blur(14px);cursor:pointer}
+.btns button:active{transform:scale(.95)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.mc{border-radius:16px;padding:10px 12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.06)}
+.mv{font-size:18px;font-weight:700;color:#fff}
+.ml{margin-top:4px;font-size:11px;color:rgba(244,247,251,.64)}
+.split{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sn{font-size:14px;font-weight:700;color:#fff}
+.sa{font-size:12px;color:rgba(244,247,251,.74);line-height:1.5}
+.st{font-size:11px;padding:5px 9px;border-radius:999px;background:rgba(255,255,255,.08);color:rgba(255,255,255,.92)}
+.mw{display:flex;align-items:center;justify-content:center;transform:translate(-50%,-100%);pointer-events:auto}
+.mw .mlb{max-width:130px;padding:4px 8px;border-radius:999px;background:rgba(10,18,34,.94);color:#fff;border:1px solid rgba(255,255,255,.12);box-shadow:0 8px 16px rgba(0,0,0,.24);font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:4px}
+.mw .md{width:18px;height:18px;border-radius:50%;border:3px solid rgba(255,255,255,.9);box-shadow:0 0 0 6px rgba(49,94,251,.15);background:#315efb}
+.mw .md.sel{background:#ff6b6b;box-shadow:0 0 0 6px rgba(255,107,107,.25)}
+.mw .ud{width:16px;height:16px;border-radius:50%;background:#38bdf8;border:3px solid rgba(255,255,255,.95);box-shadow:0 0 0 8px rgba(56,189,248,.2)}
+</style>
+</head>
+<body>
+<div id="container"></div>
+<div id="loading"><div class="icon">&#127758;</div><div id="loadMsg">正在加载地图…</div></div>
+<div id="top">
+<div class="title">实时地图</div><div class="sub" id="sub">同步场馆与定位数据中</div>
+<div class="grid"><div class="mc"><div class="mv" id="vc">0</div><div class="ml">场馆总数</div></div><div class="mc"><div class="mv" id="st">等待</div><div class="ml">状态</div></div></div>
+</div>
+<div class="btns">
+<button id="zin">+</button><button id="zout">−</button><button id="rec">定位</button>
+</div>
+<div id="bottom"><div class="split"><div><div class="sn" id="sn">未选择场馆</div><div class="sa" id="sa">点击场馆标记查看详情</div></div><div class="st" id="cb">0 个场馆</div></div></div>
+
+<script src="./leaflet/leaflet.js"></script>
+<script>
+(function(){
+var map,tl,um,markers=[],mm=[],venues=[],sv=null,svid=null;
+var curSrc=0,tileOk=false,tileErr=0,tileLoad=0;
+
+var SRC=[
+ {u:'https://webrd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=8&x={x}&y={y}&z={z}',s:'1234',n:'高德'},
+ {u:'https://rt{s}.map.gtimg.com/tile?z={z}&x={x}&y={y}&type=vector&styleid=3',s:'0123',n:'腾讯'},
+ {u:'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',s:'abcd',n:'CartoDB'},
+ {u:'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',s:'abc',n:'OSM'}
+];
+
+function $(id){return document.getElementById(id);}
+function show(m,e){
+ var l=$('loading'),lm=$('loadMsg');
+ l.className=e?'error':'';
+ lm.textContent=m||'正在加载地图…';
+ l.innerHTML=(e?'':'<div class="icon">&#127758;</div>')+'<div>'+lm.textContent+'</div>'+(e?'<button class="btn" onclick="location.reload()">点击重试</button>':'');
+}
+function hide(){$('loading').style.display='none';}
+function ss(t){var n=$('st');if(n)n.textContent=t;}
+function ssub(t){var n=$('sub');if(n)n.textContent=t;}
+function si(v){
+ sv=v||null;
+ if(!v){$('sn').textContent='未选择场馆';$('sa').textContent='点击场馆标记查看详情';return;}
+ $('sn').textContent=v.name||'未命名';
+ $('sa').textContent=v.address||'';
+}
+function sc(c){$('cb').textContent=c+' 个场馆';$('vc').textContent=String(c);}
+
+function find(id){return venues.find(function(v){return v&&v.id===id;})||null;}
+
+function eh(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+function mh(v,sel){
+ var n=v&&v.name?v.name:'未命名';
+ var t=v&&(v.typeLabel||v.type)?v.typeLabel||v.type:'';
+ return '<div class="mw"><div class="mlb">'+eh(n)+(t?' · '+eh(t):'')+'</div><div class="md'+(sel?' sel':'')+'"></div></div>';
+}
+
+function uh(){return '<div class="mw"><div class="ud"></div></div>';}
+
+function loadSrc(idx){
+ if(idx>=SRC.length){show('所有地图源均无法加载，请检查网络',true);return;}
+ curSrc=idx;var s=SRC[idx];
+ if(tl)map.removeLayer(tl);
+ tileErr=0;tileLoad=0;
+ tl=L.tileLayer(s.u,{maxZoom:18,subdomains:s.s||'abc'});
+ tl.on('tileerror',function(){tileErr++;if(tileErr>8&&tileLoad<3)loadSrc(idx+1);});
+ tl.on('tileload',function(){tileLoad++;if(!tileOk){tileOk=true;hide();ss('已加载('+s.n+')');}});
+ tl.addTo(map);
+ setTimeout(function(){if(!tileOk&&curSrc===idx)loadSrc(idx+1);},5000);
+}
+
+map=L.map('container',{zoomControl:false,preferCanvas:true}).setView([23.1291,113.2644],12);
+loadSrc(0);
+map.on('click',function(){if(svid)si(find(svid));});
+$('zin').onclick=function(){map.zoomIn();};
+$('zout').onclick=function(){map.zoomOut();};
+$('rec').onclick=function(){window.recenterToVenueOrDefault();};
+
+function rm(){
+ markers.forEach(function(m){map.removeLayer(m);});
+ markers=[];mm=[];
+ venues.forEach(function(v){addM(v);});
+ sc(markers.length);ss(markers.length>0?'已同步':'无场馆');
+ ssub(markers.length>0?'已加载场馆点位，点击标记查看详情。':'暂无场馆。');
+ if(markers.length)map.fitBounds(L.featureGroup(markers).getBounds().pad(0.18));
+}
+
+function addM(v){
+ var lng=Number(v.longitude),lat=Number(v.latitude);
+ if(!isFinite(lng)||!isFinite(lat))return;
+ var sel=v.id===svid;
+ var m=L.marker([lat,lng],{icon:L.divIcon({html:mh(v,sel),iconSize:[1,1],iconAnchor:[0,0]})});
+ m.on('click',function(){
+  svid=v.id||null;si(v);ss('已选中');rf();
+  map.setView([lat,lng],Math.max(map.getZoom(),15),{animate:true});
+  if(window.MapBridge&&window.MapBridge.onVenueSelected)window.MapBridge.onVenueSelected(v.id||'',v.name||'',v.typeLabel||v.type||'',v.address||'');
+ });
+ m.addTo(map);markers.push(m);mm.push({m:m,v:v});
+}
+
+function rf(){
+ mm.forEach(function(item){
+  if(!item||!item.m||!item.v)return;
+  item.m.setIcon(L.divIcon({html:mh(item.v,item.v.id===svid),iconSize:[1,1],iconAnchor:[0,0]}));
+ });
+}
+
+window.setVenues=function(vs){venues=Array.isArray(vs)?vs:[];if(map)rm();};
+window.setSelectedVenue=function(id){svid=id||null;if(!id||!map)return;var v=find(id);if(v){si(v);ss('已选中');map.setView([Number(v.latitude),Number(v.longitude)],15,{animate:true});rf();}};
+window.updateUserLocation=function(lng,lat,acc,follow){
+ var pos=[Number(lat),Number(lng)];
+ if(!isFinite(pos[0])||!isFinite(pos[1]))return;
+ if(!um)um=L.marker(pos,{icon:L.divIcon({html:uh(),iconSize:[16,16],iconAnchor:[8,8]})}).addTo(map);
+ else um.setLatLng(pos);
+ ss('定位中');
+ if(follow)map.setView(pos,Math.max(map.getZoom(),15),{animate:true});
+};
+window.recenterToVenueOrDefault=function(){
+ if(!map)return;
+ if(sv){map.setView([Number(sv.latitude),Number(sv.longitude)],15,{animate:true});return;}
+ if(um){map.setView(um.getLatLng(),15,{animate:true});return;}
+ if(markers.length){map.fitBounds(L.featureGroup(markers).getBounds().pad(0.18));return;}
+ map.setView([23.1291,113.2644],12,{animate:true});
+};
+})();
+</script>
+</body>
+</html>
